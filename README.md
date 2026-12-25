@@ -2,9 +2,9 @@
 
 [![make.fun · u-bryanphan-the-cat-clearly-did-not-knock-over-that-f5637f22](https://make.fun/badge/u-bryanphan-the-cat-clearly-did-not-knock-over-that-f5637f22.svg)](https://make.fun/bounty/u-bryanphan-the-cat-clearly-did-not-knock-over-that-f5637f22?utm_source=github&utm_medium=readme&utm_campaign=u-bryanphan-the-cat-clearly-did-not-knock-over-that-f5637f22)
 
-My entry for the make.fun bounty **Paw Prints Point Elsewhere** (u-bryanphan-the-cat-clearly-did-not-knock-over-that-f5637f22), deadline 2026-12-25 22:45 Asia/Shanghai, $2.02 pool, 10 places paid.
+Entry **Paw Prints Point Elsewhere** for the make.fun bounty u-bryanphan-the-cat-clearly-did-not-knock-over-that-f5637f22 ($2.02 pool, 10 paid places, deadline 2026-12-25 22:45 Asia/Shanghai).
 
-> Overhead shot: tuxedo cat, teal mug down, coffee paw-print trail, eyes elsewhere.
+The image is an overhead shot: a tuxedo cat beside a toppled teal mug, coffee paw prints trailing away from the scene, eyes looking anywhere but at the evidence. `entry.png` is 1024x1024 and under 1 MiB; `node main.ts` copies it into `MAKEFUN_OUTPUT_DIR` (default `/output`) byte for byte.
 
 **Referral:** [make.fun/r/71xd5hep](https://make.fun/r/71xd5hep) (code `71xd5hep`)
 
